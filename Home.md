@@ -1,4 +1,3 @@
-Welcome to the trilium wiki!
 # Overview
 Basic overview of the Trilium project is available at project homepage - https://github.com/zadam/trilium#trilium-notes
 
